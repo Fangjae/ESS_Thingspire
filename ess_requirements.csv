@@ -1,0 +1,4 @@
+reduce_pct,target_kW,energy_needed_kWh,peak_power_needed_kW,minutes_over_target,spec_capacity_kWh,spec_peak_power_kW
+5,2.397,0.004,0.126,2,0.005,0.126
+10,2.271,0.008,0.252,2,0.01,0.252
+20,2.019,0.029,0.505,7,0.036,0.505

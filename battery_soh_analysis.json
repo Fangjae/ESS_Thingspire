@@ -1,0 +1,2168 @@
+{
+  "analysis_results": {
+    "저온_저속": {
+      "condition": {
+        "temp": -10,
+        "charge_rate": 0.2,
+        "discharge_rate": 0.2,
+        "name": "저온_저속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.24702194555236,
+          "capacity_retention_percent": 99.24702194555236,
+          "remaining_capacity_mah": 4962.3510972776185,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.49971365060952,
+          "capacity_retention_percent": 98.49971365060952,
+          "remaining_capacity_mah": 4924.985682530476,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 97.75803242312668,
+          "capacity_retention_percent": 97.75803242312668,
+          "remaining_capacity_mah": 4887.901621156334,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 97.02193589252073,
+          "capacity_retention_percent": 97.02193589252073,
+          "remaining_capacity_mah": 4851.096794626036,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 96.2913820072498,
+          "capacity_retention_percent": 96.2913820072498,
+          "remaining_capacity_mah": 4814.56910036249,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 95.56632903241086,
+          "capacity_retention_percent": 95.56632903241086,
+          "remaining_capacity_mah": 4778.316451620543,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 94.84673554735559,
+          "capacity_retention_percent": 94.84673554735559,
+          "remaining_capacity_mah": 4742.336777367779,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 94.13256044332401,
+          "capacity_retention_percent": 94.13256044332401,
+          "remaining_capacity_mah": 4706.6280221662,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 93.42376292109613,
+          "capacity_retention_percent": 93.42376292109613,
+          "remaining_capacity_mah": 4671.188146054807,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 92.72030248866108,
+          "capacity_retention_percent": 92.72030248866108,
+          "remaining_capacity_mah": 4636.015124433054,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 92.022138958904,
+          "capacity_retention_percent": 92.022138958904,
+          "remaining_capacity_mah": 4601.1069479452,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 91.32923244731013,
+          "capacity_retention_percent": 91.32923244731013,
+          "remaining_capacity_mah": 4566.461622365507,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 90.64154336968643,
+          "capacity_retention_percent": 90.64154336968643,
+          "remaining_capacity_mah": 4532.077168484321,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 89.95903243990006,
+          "capacity_retention_percent": 89.95903243990006,
+          "remaining_capacity_mah": 4497.951621995003,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 89.28166066763417,
+          "capacity_retention_percent": 89.28166066763417,
+          "remaining_capacity_mah": 4464.083033381708,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 88.60938935616048,
+          "capacity_retention_percent": 88.60938935616048,
+          "remaining_capacity_mah": 4430.469467808024,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 87.94218010012852,
+          "capacity_retention_percent": 87.94218010012852,
+          "remaining_capacity_mah": 4397.109005006426,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 87.27999478337175,
+          "capacity_retention_percent": 87.27999478337175,
+          "remaining_capacity_mah": 4363.999739168587,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 86.62279557672991,
+          "capacity_retention_percent": 86.62279557672991,
+          "remaining_capacity_mah": 4331.139778836496,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 85.9705449358881,
+          "capacity_retention_percent": 85.9705449358881,
+          "remaining_capacity_mah": 4298.527246794405,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 85.32320559923183,
+          "capacity_retention_percent": 85.32320559923183,
+          "remaining_capacity_mah": 4266.160279961591,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 84.68074058571837,
+          "capacity_retention_percent": 84.68074058571837,
+          "remaining_capacity_mah": 4234.037029285919,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 84.04311319276417,
+          "capacity_retention_percent": 84.04311319276417,
+          "remaining_capacity_mah": 4202.155659638208,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 83.41028699414808,
+          "capacity_retention_percent": 83.41028699414808,
+          "remaining_capacity_mah": 4170.514349707404,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 82.78222583793034,
+          "capacity_retention_percent": 82.78222583793034,
+          "remaining_capacity_mah": 4139.111291896517,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 82.15889384438745,
+          "capacity_retention_percent": 82.15889384438745,
+          "remaining_capacity_mah": 4107.944692219372,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 81.54025540396228,
+          "capacity_retention_percent": 81.54025540396228,
+          "remaining_capacity_mah": 4077.012770198114,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 80.9262751752299,
+          "capacity_retention_percent": 80.9262751752299,
+          "remaining_capacity_mah": 4046.313758761495,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 80.3169180828785,
+          "capacity_retention_percent": 80.3169180828785,
+          "remaining_capacity_mah": 4015.845904143925,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 79.71214931570574,
+          "capacity_retention_percent": 79.71214931570574,
+          "remaining_capacity_mah": 3985.6074657852873,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        }
+      ]
+    },
+    "저온_고속": {
+      "condition": {
+        "temp": -10,
+        "charge_rate": 1.0,
+        "discharge_rate": 1.0,
+        "name": "저온_고속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.22321096003212,
+          "capacity_retention_percent": 99.22321096003212,
+          "remaining_capacity_mah": 4961.160548001606,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.45245593219038,
+          "capacity_retention_percent": 98.45245593219038,
+          "remaining_capacity_mah": 4922.622796609518,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 97.68768804492991,
+          "capacity_retention_percent": 97.68768804492991,
+          "remaining_capacity_mah": 4884.3844022464955,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 96.9288607907989,
+          "capacity_retention_percent": 96.9288607907989,
+          "remaining_capacity_mah": 4846.443039539945,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 96.17592802361024,
+          "capacity_retention_percent": 96.17592802361024,
+          "remaining_capacity_mah": 4808.796401180512,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 95.42884395563543,
+          "capacity_retention_percent": 95.42884395563543,
+          "remaining_capacity_mah": 4771.442197781772,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 94.68756315482,
+          "capacity_retention_percent": 94.68756315482,
+          "remaining_capacity_mah": 4734.378157741,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 93.9520405420207,
+          "capacity_retention_percent": 93.9520405420207,
+          "remaining_capacity_mah": 4697.602027101035,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 93.22223138826409,
+          "capacity_retention_percent": 93.22223138826409,
+          "remaining_capacity_mah": 4661.111569413204,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 92.49809131202656,
+          "capacity_retention_percent": 92.49809131202656,
+          "remaining_capacity_mah": 4624.904565601329,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 91.77957627653525,
+          "capacity_retention_percent": 91.77957627653525,
+          "remaining_capacity_mah": 4588.978813826763,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 91.06664258709017,
+          "capacity_retention_percent": 91.06664258709017,
+          "remaining_capacity_mah": 4553.332129354509,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 90.35924688840693,
+          "capacity_retention_percent": 90.35924688840693,
+          "remaining_capacity_mah": 4517.962344420346,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 89.65734616198027,
+          "capacity_retention_percent": 89.65734616198027,
+          "remaining_capacity_mah": 4482.867308099013,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 88.96089772346794,
+          "capacity_retention_percent": 88.96089772346794,
+          "remaining_capacity_mah": 4448.044886173397,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 88.269859220095,
+          "capacity_retention_percent": 88.269859220095,
+          "remaining_capacity_mah": 4413.49296100475,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 87.58418862807822,
+          "capacity_retention_percent": 87.58418862807822,
+          "remaining_capacity_mah": 4379.209431403911,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 86.90384425007052,
+          "capacity_retention_percent": 86.90384425007052,
+          "remaining_capacity_mah": 4345.192212503526,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 86.22878471262521,
+          "capacity_retention_percent": 86.22878471262521,
+          "remaining_capacity_mah": 4311.439235631261,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 85.55896896368004,
+          "capacity_retention_percent": 85.55896896368004,
+          "remaining_capacity_mah": 4277.948448184003,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 84.89435627006065,
+          "capacity_retention_percent": 84.89435627006065,
+          "remaining_capacity_mah": 4244.717813503033,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 84.23490621500353,
+          "capacity_retention_percent": 84.23490621500353,
+          "remaining_capacity_mah": 4211.745310750177,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 83.58057869569816,
+          "capacity_retention_percent": 83.58057869569816,
+          "remaining_capacity_mah": 4179.028934784908,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 82.93133392084825,
+          "capacity_retention_percent": 82.93133392084825,
+          "remaining_capacity_mah": 4146.566696042412,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 82.28713240825194,
+          "capacity_retention_percent": 82.28713240825194,
+          "remaining_capacity_mah": 4114.356620412597,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 81.64793498240077,
+          "capacity_retention_percent": 81.64793498240077,
+          "remaining_capacity_mah": 4082.3967491200387,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 81.01370277209739,
+          "capacity_retention_percent": 81.01370277209739,
+          "remaining_capacity_mah": 4050.6851386048693,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 80.38439720809157,
+          "capacity_retention_percent": 80.38439720809157,
+          "remaining_capacity_mah": 4019.219860404579,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 79.75998002073487,
+          "capacity_retention_percent": 79.75998002073487,
+          "remaining_capacity_mah": 3987.9990010367437,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 79.14041323765323,
+          "capacity_retention_percent": 79.14041323765323,
+          "remaining_capacity_mah": 3957.020661882662,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        }
+      ]
+    },
+    "상온_저속": {
+      "condition": {
+        "temp": 20,
+        "charge_rate": 0.2,
+        "discharge_rate": 0.2,
+        "name": "상온_저속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.49737081390998,
+          "capacity_retention_percent": 99.49737081390998,
+          "remaining_capacity_mah": 4974.868540695499,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.99726798880705,
+          "capacity_retention_percent": 98.99726798880705,
+          "remaining_capacity_mah": 4949.863399440353,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 98.49967882646355,
+          "capacity_retention_percent": 98.49967882646355,
+          "remaining_capacity_mah": 4924.9839413231775,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 98.00459069247681,
+          "capacity_retention_percent": 98.00459069247681,
+          "remaining_capacity_mah": 4900.229534623841,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 97.51199101594837,
+          "capacity_retention_percent": 97.51199101594837,
+          "remaining_capacity_mah": 4875.5995507974185,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 97.02186728916472,
+          "capacity_retention_percent": 97.02186728916472,
+          "remaining_capacity_mah": 4851.0933644582365,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 96.53420706727985,
+          "capacity_retention_percent": 96.53420706727985,
+          "remaining_capacity_mah": 4826.710353363993,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 96.04899796799913,
+          "capacity_retention_percent": 96.04899796799913,
+          "remaining_capacity_mah": 4802.4498983999565,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 95.56622767126495,
+          "capacity_retention_percent": 95.56622767126495,
+          "remaining_capacity_mah": 4778.311383563248,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 95.08588391894394,
+          "capacity_retention_percent": 95.08588391894394,
+          "remaining_capacity_mah": 4754.294195947196,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 94.60795451451564,
+          "capacity_retention_percent": 94.60795451451564,
+          "remaining_capacity_mah": 4730.397725725782,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 94.13242732276292,
+          "capacity_retention_percent": 94.13242732276292,
+          "remaining_capacity_mah": 4706.621366138146,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 93.65929026946374,
+          "capacity_retention_percent": 93.65929026946374,
+          "remaining_capacity_mah": 4682.964513473186,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 93.18853134108464,
+          "capacity_retention_percent": 93.18853134108464,
+          "remaining_capacity_mah": 4659.426567054233,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 92.72013858447569,
+          "capacity_retention_percent": 92.72013858447569,
+          "remaining_capacity_mah": 4636.006929223784,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 92.25410010656701,
+          "capacity_retention_percent": 92.25410010656701,
+          "remaining_capacity_mah": 4612.70500532835,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 91.7904040740667,
+          "capacity_retention_percent": 91.7904040740667,
+          "remaining_capacity_mah": 4589.520203703335,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 91.32903871316047,
+          "capacity_retention_percent": 91.32903871316047,
+          "remaining_capacity_mah": 4566.451935658023,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 90.86999230921268,
+          "capacity_retention_percent": 90.86999230921268,
+          "remaining_capacity_mah": 4543.499615460634,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 90.41325320646881,
+          "capacity_retention_percent": 90.41325320646881,
+          "remaining_capacity_mah": 4520.662660323441,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 89.95880980775964,
+          "capacity_retention_percent": 89.95880980775964,
+          "remaining_capacity_mah": 4497.940490387981,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 89.50665057420662,
+          "capacity_retention_percent": 89.50665057420662,
+          "remaining_capacity_mah": 4475.332528710331,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 89.05676402492904,
+          "capacity_retention_percent": 89.05676402492904,
+          "remaining_capacity_mah": 4452.838201246452,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 88.60913873675243,
+          "capacity_retention_percent": 88.60913873675243,
+          "remaining_capacity_mah": 4430.4569368376215,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 88.1637633439185,
+          "capacity_retention_percent": 88.1637633439185,
+          "remaining_capacity_mah": 4408.188167195925,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 87.72062653779665,
+          "capacity_retention_percent": 87.72062653779665,
+          "remaining_capacity_mah": 4386.031326889832,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 87.27971706659665,
+          "capacity_retention_percent": 87.27971706659665,
+          "remaining_capacity_mah": 4363.985853329833,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 86.84102373508313,
+          "capacity_retention_percent": 86.84102373508313,
+          "remaining_capacity_mah": 4342.051186754156,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 86.40453540429125,
+          "capacity_retention_percent": 86.40453540429125,
+          "remaining_capacity_mah": 4320.226770214563,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 85.9702409912438,
+          "capacity_retention_percent": 85.9702409912438,
+          "remaining_capacity_mah": 4298.5120495621895,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        }
+      ]
+    },
+    "상온_고속": {
+      "condition": {
+        "temp": 20,
+        "charge_rate": 1.0,
+        "discharge_rate": 1.0,
+        "name": "상온_고속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.48145577311172,
+          "capacity_retention_percent": 99.48145577311172,
+          "remaining_capacity_mah": 4974.072788655586,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.96560042737582,
+          "capacity_retention_percent": 98.96560042737582,
+          "remaining_capacity_mah": 4948.2800213687915,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 98.45242001975433,
+          "capacity_retention_percent": 98.45242001975433,
+          "remaining_capacity_mah": 4922.621000987717,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 97.94190067951008,
+          "capacity_retention_percent": 97.94190067951008,
+          "remaining_capacity_mah": 4897.0950339755045,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 97.43402860783182,
+          "capacity_retention_percent": 97.43402860783182,
+          "remaining_capacity_mah": 4871.701430391591,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 96.92879007746123,
+          "capacity_retention_percent": 96.92879007746123,
+          "remaining_capacity_mah": 4846.439503873061,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 96.4261714323219,
+          "capacity_retention_percent": 96.4261714323219,
+          "remaining_capacity_mah": 4821.308571616095,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 95.92615908715018,
+          "capacity_retention_percent": 95.92615908715018,
+          "remaining_capacity_mah": 4796.3079543575095,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 95.42873952712809,
+          "capacity_retention_percent": 95.42873952712809,
+          "remaining_capacity_mah": 4771.436976356405,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 94.9338993075179,
+          "capacity_retention_percent": 94.9338993075179,
+          "remaining_capacity_mah": 4746.694965375895,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 94.44162505329884,
+          "capacity_retention_percent": 94.44162505329884,
+          "remaining_capacity_mah": 4722.0812526649415,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 93.95190345880548,
+          "capacity_retention_percent": 93.95190345880548,
+          "remaining_capacity_mah": 4697.595172940274,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 93.46472128736818,
+          "capacity_retention_percent": 93.46472128736818,
+          "remaining_capacity_mah": 4673.236064368409,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 92.98006537095532,
+          "capacity_retention_percent": 92.98006537095532,
+          "remaining_capacity_mah": 4649.003268547765,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 92.49792260981727,
+          "capacity_retention_percent": 92.49792260981727,
+          "remaining_capacity_mah": 4624.8961304908635,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 92.01827997213246,
+          "capacity_retention_percent": 92.01827997213246,
+          "remaining_capacity_mah": 4600.913998606623,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 91.54112449365506,
+          "capacity_retention_percent": 91.54112449365506,
+          "remaining_capacity_mah": 4577.056224682753,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 91.0664432773646,
+          "capacity_retention_percent": 91.0664432773646,
+          "remaining_capacity_mah": 4553.32216386823,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 90.59422349311733,
+          "capacity_retention_percent": 90.59422349311733,
+          "remaining_capacity_mah": 4529.711174655866,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 90.1244523772995,
+          "capacity_retention_percent": 90.1244523772995,
+          "remaining_capacity_mah": 4506.222618864975,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 89.65711723248234,
+          "capacity_retention_percent": 89.65711723248234,
+          "remaining_capacity_mah": 4482.855861624116,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 89.19220542707883,
+          "capacity_retention_percent": 89.19220542707883,
+          "remaining_capacity_mah": 4459.610271353941,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 88.72970439500237,
+          "capacity_retention_percent": 88.72970439500237,
+          "remaining_capacity_mah": 4436.485219750119,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 88.26960163532705,
+          "capacity_retention_percent": 88.26960163532705,
+          "remaining_capacity_mah": 4413.480081766352,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 87.81188471194977,
+          "capacity_retention_percent": 87.81188471194977,
+          "remaining_capacity_mah": 4390.5942355974885,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 87.35654125325415,
+          "capacity_retention_percent": 87.35654125325415,
+          "remaining_capacity_mah": 4367.827062662707,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 86.90355895177612,
+          "capacity_retention_percent": 86.90355895177612,
+          "remaining_capacity_mah": 4345.177947588806,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 86.45292556387122,
+          "capacity_retention_percent": 86.45292556387122,
+          "remaining_capacity_mah": 4322.646278193561,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 86.00462890938374,
+          "capacity_retention_percent": 86.00462890938374,
+          "remaining_capacity_mah": 4300.231445469187,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 85.55865687131744,
+          "capacity_retention_percent": 85.55865687131744,
+          "remaining_capacity_mah": 4277.932843565872,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        }
+      ]
+    },
+    "고온_저속": {
+      "condition": {
+        "temp": 40,
+        "charge_rate": 0.2,
+        "discharge_rate": 0.2,
+        "name": "고온_저속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.49736424484523,
+          "capacity_retention_percent": 99.49736424484523,
+          "remaining_capacity_mah": 4974.8682122422615,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.99725491671407,
+          "capacity_retention_percent": 98.99725491671407,
+          "remaining_capacity_mah": 4949.862745835703,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 98.49965931688097,
+          "capacity_retention_percent": 98.49965931688097,
+          "remaining_capacity_mah": 4924.982965844048,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 98.00456481044868,
+          "capacity_retention_percent": 98.00456481044868,
+          "remaining_capacity_mah": 4900.228240522434,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 97.51195882602755,
+          "capacity_retention_percent": 97.51195882602755,
+          "remaining_capacity_mah": 4875.597941301377,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 97.02182885541615,
+          "capacity_retention_percent": 97.02182885541615,
+          "remaining_capacity_mah": 4851.091442770808,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 96.53416245328376,
+          "capacity_retention_percent": 96.53416245328376,
+          "remaining_capacity_mah": 4826.708122664188,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 96.04894723685437,
+          "capacity_retention_percent": 96.04894723685437,
+          "remaining_capacity_mah": 4802.447361842719,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 95.5661708855922,
+          "capacity_retention_percent": 95.5661708855922,
+          "remaining_capacity_mah": 4778.30854427961,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 95.08582114088891,
+          "capacity_retention_percent": 95.08582114088891,
+          "remaining_capacity_mah": 4754.291057044446,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 94.6078858057523,
+          "capacity_retention_percent": 94.6078858057523,
+          "remaining_capacity_mah": 4730.394290287615,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 94.1323527444966,
+          "capacity_retention_percent": 94.1323527444966,
+          "remaining_capacity_mah": 4706.61763722483,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 93.65920988243435,
+          "capacity_retention_percent": 93.65920988243435,
+          "remaining_capacity_mah": 4682.960494121718,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 93.1884452055698,
+          "capacity_retention_percent": 93.1884452055698,
+          "remaining_capacity_mah": 4659.42226027849,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 92.72004676029381,
+          "capacity_retention_percent": 92.72004676029381,
+          "remaining_capacity_mah": 4636.002338014691,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 92.25400265308035,
+          "capacity_retention_percent": 92.25400265308035,
+          "remaining_capacity_mah": 4612.700132654018,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 91.79030105018454,
+          "capacity_retention_percent": 91.79030105018454,
+          "remaining_capacity_mah": 4589.515052509227,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 91.32893017734212,
+          "capacity_retention_percent": 91.32893017734212,
+          "remaining_capacity_mah": 4566.446508867106,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 90.86987831947046,
+          "capacity_retention_percent": 90.86987831947046,
+          "remaining_capacity_mah": 4543.493915973523,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 90.41313382037119,
+          "capacity_retention_percent": 90.41313382037119,
+          "remaining_capacity_mah": 4520.656691018559,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 89.95868508243407,
+          "capacity_retention_percent": 89.95868508243407,
+          "remaining_capacity_mah": 4497.934254121704,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 89.50652056634269,
+          "capacity_retention_percent": 89.50652056634269,
+          "remaining_capacity_mah": 4475.326028317134,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 89.05662879078129,
+          "capacity_retention_percent": 89.05662879078129,
+          "remaining_capacity_mah": 4452.831439539064,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 88.60899833214337,
+          "capacity_retention_percent": 88.60899833214337,
+          "remaining_capacity_mah": 4430.449916607169,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 88.16361782424154,
+          "capacity_retention_percent": 88.16361782424154,
+          "remaining_capacity_mah": 4408.180891212077,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 87.7204759580189,
+          "capacity_retention_percent": 87.7204759580189,
+          "remaining_capacity_mah": 4386.023797900944,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 87.27956148126196,
+          "capacity_retention_percent": 87.27956148126196,
+          "remaining_capacity_mah": 4363.978074063099,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 86.84086319831485,
+          "capacity_retention_percent": 86.84086319831485,
+          "remaining_capacity_mah": 4342.043159915743,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 86.4043699697951,
+          "capacity_retention_percent": 86.4043699697951,
+          "remaining_capacity_mah": 4320.218498489755,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 85.97007071231069,
+          "capacity_retention_percent": 85.97007071231069,
+          "remaining_capacity_mah": 4298.503535615534,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        }
+      ]
+    },
+    "고온_고속": {
+      "condition": {
+        "temp": 40,
+        "charge_rate": 1.0,
+        "discharge_rate": 1.0,
+        "name": "고온_고속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.48144899658935,
+          "capacity_retention_percent": 99.48144899658935,
+          "remaining_capacity_mah": 4974.072449829468,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.96558694461008,
+          "capacity_retention_percent": 98.96558694461008,
+          "remaining_capacity_mah": 4948.279347230504,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 98.45239990047756,
+          "capacity_retention_percent": 98.45239990047756,
+          "remaining_capacity_mah": 4922.619995023878,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 97.94187399291177,
+          "capacity_retention_percent": 97.94187399291177,
+          "remaining_capacity_mah": 4897.0936996455885,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 97.43399542256232,
+          "capacity_retention_percent": 97.43399542256232,
+          "remaining_capacity_mah": 4871.699771128116,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 96.92875046163554,
+          "capacity_retention_percent": 96.92875046163554,
+          "remaining_capacity_mah": 4846.437523081778,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 96.42612545352333,
+          "capacity_retention_percent": 96.42612545352333,
+          "remaining_capacity_mah": 4821.306272676166,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 95.92610681243407,
+          "capacity_retention_percent": 95.92610681243407,
+          "remaining_capacity_mah": 4796.305340621704,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 95.42868102302542,
+          "capacity_retention_percent": 95.42868102302542,
+          "remaining_capacity_mah": 4771.434051151271,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 94.93383464003897,
+          "capacity_retention_percent": 94.93383464003897,
+          "remaining_capacity_mah": 4746.691732001948,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 94.44155428793685,
+          "capacity_retention_percent": 94.44155428793685,
+          "remaining_capacity_mah": 4722.077714396843,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 93.95182666054012,
+          "capacity_retention_percent": 93.95182666054012,
+          "remaining_capacity_mah": 4697.591333027006,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 93.46463852066927,
+          "capacity_retention_percent": 93.46463852066927,
+          "remaining_capacity_mah": 4673.231926033463,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 92.97997669978619,
+          "capacity_retention_percent": 92.97997669978619,
+          "remaining_capacity_mah": 4648.998834989309,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 92.49782809763846,
+          "capacity_retention_percent": 92.49782809763846,
+          "remaining_capacity_mah": 4624.891404881922,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 92.0181796819051,
+          "capacity_retention_percent": 92.0181796819051,
+          "remaining_capacity_mah": 4600.908984095255,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 91.54101848784435,
+          "capacity_retention_percent": 91.54101848784435,
+          "remaining_capacity_mah": 4577.050924392218,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 91.06633161794332,
+          "capacity_retention_percent": 91.06633161794332,
+          "remaining_capacity_mah": 4553.316580897166,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 90.59410624156921,
+          "capacity_retention_percent": 90.59410624156921,
+          "remaining_capacity_mah": 4529.70531207846,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 90.12432959462264,
+          "capacity_retention_percent": 90.12432959462264,
+          "remaining_capacity_mah": 4506.216479731132,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 89.6569889791926,
+          "capacity_retention_percent": 89.6569889791926,
+          "remaining_capacity_mah": 4482.8494489596305,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 89.19207176321322,
+          "capacity_retention_percent": 89.19207176321322,
+          "remaining_capacity_mah": 4459.603588160661,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 88.72956538012232,
+          "capacity_retention_percent": 88.72956538012232,
+          "remaining_capacity_mah": 4436.4782690061165,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 88.2694573285218,
+          "capacity_retention_percent": 88.2694573285218,
+          "remaining_capacity_mah": 4413.47286642609,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 87.81173517183962,
+          "capacity_retention_percent": 87.81173517183962,
+          "remaining_capacity_mah": 4390.5867585919805,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 87.35638653799373,
+          "capacity_retention_percent": 87.35638653799373,
+          "remaining_capacity_mah": 4367.8193268996865,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 86.90339911905768,
+          "capacity_retention_percent": 86.90339911905768,
+          "remaining_capacity_mah": 4345.169955952884,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 86.45276067092784,
+          "capacity_retention_percent": 86.45276067092784,
+          "remaining_capacity_mah": 4322.638033546392,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 86.00445901299253,
+          "capacity_retention_percent": 86.00445901299253,
+          "remaining_capacity_mah": 4300.222950649626,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 85.55848202780275,
+          "capacity_retention_percent": 85.55848202780275,
+          "remaining_capacity_mah": 4277.924101390137,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        }
+      ]
+    },
+    "극고온_저속": {
+      "condition": {
+        "temp": 60,
+        "charge_rate": 0.2,
+        "discharge_rate": 0.2,
+        "name": "극고온_저속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.09706491575288,
+          "capacity_retention_percent": 99.09706491575288,
+          "remaining_capacity_mah": 4954.8532457876445,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.20228274916941,
+          "capacity_retention_percent": 98.20228274916941,
+          "remaining_capacity_mah": 4910.11413745847,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 97.31557988469561,
+          "capacity_retention_percent": 97.31557988469561,
+          "remaining_capacity_mah": 4865.778994234781,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 96.43688337147816,
+          "capacity_retention_percent": 96.43688337147816,
+          "remaining_capacity_mah": 4821.844168573908,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 95.56612091736262,
+          "capacity_retention_percent": 95.56612091736262,
+          "remaining_capacity_mah": 4778.306045868131,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 94.70322088294574,
+          "capacity_retention_percent": 94.70322088294574,
+          "remaining_capacity_mah": 4735.161044147287,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 93.84811227568159,
+          "capacity_retention_percent": 93.84811227568159,
+          "remaining_capacity_mah": 4692.405613784079,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 93.00072474404082,
+          "capacity_retention_percent": 93.00072474404082,
+          "remaining_capacity_mah": 4650.036237202041,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 92.1609885717228,
+          "capacity_retention_percent": 92.1609885717228,
+          "remaining_capacity_mah": 4608.0494285861405,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 91.32883467191975,
+          "capacity_retention_percent": 91.32883467191975,
+          "remaining_capacity_mah": 4566.441733595987,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 90.50419458163293,
+          "capacity_retention_percent": 90.50419458163293,
+          "remaining_capacity_mah": 4525.209729081646,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 89.6870004560401,
+          "capacity_retention_percent": 89.6870004560401,
+          "remaining_capacity_mah": 4484.350022802005,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 88.87718506291364,
+          "capacity_retention_percent": 88.87718506291364,
+          "remaining_capacity_mah": 4443.8592531456825,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 88.07468177708935,
+          "capacity_retention_percent": 88.07468177708935,
+          "remaining_capacity_mah": 4403.734088854468,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 87.27942457498501,
+          "capacity_retention_percent": 87.27942457498501,
+          "remaining_capacity_mah": 4363.97122874925,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 86.49134802916848,
+          "capacity_retention_percent": 86.49134802916848,
+          "remaining_capacity_mah": 4324.567401458424,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 85.71038730297485,
+          "capacity_retention_percent": 85.71038730297485,
+          "remaining_capacity_mah": 4285.5193651487425,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 84.9364781451722,
+          "capacity_retention_percent": 84.9364781451722,
+          "remaining_capacity_mah": 4246.82390725861,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 84.16955688467557,
+          "capacity_retention_percent": 84.16955688467557,
+          "remaining_capacity_mah": 4208.477844233778,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 83.4095604253085,
+          "capacity_retention_percent": 83.4095604253085,
+          "remaining_capacity_mah": 4170.478021265425,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 82.65642624061209,
+          "capacity_retention_percent": 82.65642624061209,
+          "remaining_capacity_mah": 4132.8213120306045,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 81.91009236870076,
+          "capacity_retention_percent": 81.91009236870076,
+          "remaining_capacity_mah": 4095.504618435038,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 81.17049740716455,
+          "capacity_retention_percent": 81.17049740716455,
+          "remaining_capacity_mah": 4058.524870358227,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 80.43758050801738,
+          "capacity_retention_percent": 80.43758050801738,
+          "remaining_capacity_mah": 4021.879025400869,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 79.71128137269096,
+          "capacity_retention_percent": 79.71128137269096,
+          "remaining_capacity_mah": 3985.564068634548,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 78.991540247074,
+          "capacity_retention_percent": 78.991540247074,
+          "remaining_capacity_mah": 3949.5770123537,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 78.27829791659599,
+          "capacity_retention_percent": 78.27829791659599,
+          "remaining_capacity_mah": 3913.914895829799,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 77.57149570135556,
+          "capacity_retention_percent": 77.57149570135556,
+          "remaining_capacity_mah": 3878.574785067778,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 76.87107545129278,
+          "capacity_retention_percent": 76.87107545129278,
+          "remaining_capacity_mah": 3843.553772564639,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 76.17697954140499,
+          "capacity_retention_percent": 76.17697954140499,
+          "remaining_capacity_mah": 3808.8489770702495,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        }
+      ]
+    },
+    "극고온_고속": {
+      "condition": {
+        "temp": 60,
+        "charge_rate": 1.0,
+        "discharge_rate": 1.0,
+        "name": "극고온_고속"
+      },
+      "cycles_data": [
+        {
+          "cycle": 0,
+          "soh_percent": 100.0,
+          "capacity_retention_percent": 100.0,
+          "remaining_capacity_mah": 5000.0,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 50,
+          "soh_percent": 99.06853422043928,
+          "capacity_retention_percent": 99.06853422043928,
+          "remaining_capacity_mah": 4953.4267110219635,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 100,
+          "soh_percent": 98.14574472586348,
+          "capacity_retention_percent": 98.14574472586348,
+          "remaining_capacity_mah": 4907.287236293174,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 150,
+          "soh_percent": 97.23155069964704,
+          "capacity_retention_percent": 97.23155069964704,
+          "remaining_capacity_mah": 4861.577534982352,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 200,
+          "soh_percent": 96.3258720779436,
+          "capacity_retention_percent": 96.3258720779436,
+          "remaining_capacity_mah": 4816.29360389718,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 250,
+          "soh_percent": 95.42862954267412,
+          "capacity_retention_percent": 95.42862954267412,
+          "remaining_capacity_mah": 4771.431477133706,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 300,
+          "soh_percent": 94.53974451458032,
+          "capacity_retention_percent": 94.53974451458032,
+          "remaining_capacity_mah": 4726.987225729015,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 350,
+          "soh_percent": 93.65913914634288,
+          "capacity_retention_percent": 93.65913914634288,
+          "remaining_capacity_mah": 4682.956957317144,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 400,
+          "soh_percent": 92.78673631576353,
+          "capacity_retention_percent": 92.78673631576353,
+          "remaining_capacity_mah": 4639.336815788177,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 450,
+          "soh_percent": 91.92245961901095,
+          "capacity_retention_percent": 91.92245961901095,
+          "remaining_capacity_mah": 4596.122980950548,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 500,
+          "soh_percent": 91.06623336392934,
+          "capacity_retention_percent": 91.06623336392934,
+          "remaining_capacity_mah": 4553.311668196467,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 550,
+          "soh_percent": 90.21798256340944,
+          "capacity_retention_percent": 90.21798256340944,
+          "remaining_capacity_mah": 4510.899128170472,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 600,
+          "soh_percent": 89.37763292882121,
+          "capacity_retention_percent": 89.37763292882121,
+          "remaining_capacity_mah": 4468.881646441061,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 650,
+          "soh_percent": 88.54511086350784,
+          "capacity_retention_percent": 88.54511086350784,
+          "remaining_capacity_mah": 4427.255543175393,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 700,
+          "soh_percent": 87.72034345634016,
+          "capacity_retention_percent": 87.72034345634016,
+          "remaining_capacity_mah": 4386.017172817008,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 750,
+          "soh_percent": 86.90325847533123,
+          "capacity_retention_percent": 86.90325847533123,
+          "remaining_capacity_mah": 4345.162923766561,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 800,
+          "soh_percent": 86.09378436131031,
+          "capacity_retention_percent": 86.09378436131031,
+          "remaining_capacity_mah": 4304.689218065516,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 850,
+          "soh_percent": 85.2918502216559,
+          "capacity_retention_percent": 85.2918502216559,
+          "remaining_capacity_mah": 4264.592511082796,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 900,
+          "soh_percent": 84.497385824087,
+          "capacity_retention_percent": 84.497385824087,
+          "remaining_capacity_mah": 4224.86929120435,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 950,
+          "soh_percent": 83.71032159051224,
+          "capacity_retention_percent": 83.71032159051224,
+          "remaining_capacity_mah": 4185.5160795256115,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1000,
+          "soh_percent": 82.93058859093638,
+          "capacity_retention_percent": 82.93058859093638,
+          "remaining_capacity_mah": 4146.529429546819,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1050,
+          "soh_percent": 82.15811853742352,
+          "capacity_retention_percent": 82.15811853742352,
+          "remaining_capacity_mah": 4107.905926871176,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1100,
+          "soh_percent": 81.39284377811649,
+          "capacity_retention_percent": 81.39284377811649,
+          "remaining_capacity_mah": 4069.6421889058242,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1150,
+          "soh_percent": 80.63469729131201,
+          "capacity_retention_percent": 80.63469729131201,
+          "remaining_capacity_mah": 4031.7348645656,
+          "price_krw": 6000.0,
+          "price_degradation_percent": 0.0
+        },
+        {
+          "cycle": 1200,
+          "soh_percent": 79.88361267959107,
+          "capacity_retention_percent": 79.88361267959107,
+          "remaining_capacity_mah": 3994.1806339795535,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1250,
+          "soh_percent": 79.13952416400384,
+          "capacity_retention_percent": 79.13952416400384,
+          "remaining_capacity_mah": 3956.9762082001926,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1300,
+          "soh_percent": 78.40236657830896,
+          "capacity_retention_percent": 78.40236657830896,
+          "remaining_capacity_mah": 3920.118328915448,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1350,
+          "soh_percent": 77.67207536326626,
+          "capacity_retention_percent": 77.67207536326626,
+          "remaining_capacity_mah": 3883.603768163313,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1400,
+          "soh_percent": 76.94858656098282,
+          "capacity_retention_percent": 76.94858656098282,
+          "remaining_capacity_mah": 3847.429328049141,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1450,
+          "soh_percent": 76.2318368093116,
+          "capacity_retention_percent": 76.2318368093116,
+          "remaining_capacity_mah": 3811.5918404655804,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        },
+        {
+          "cycle": 1500,
+          "soh_percent": 75.52176333630229,
+          "capacity_retention_percent": 75.52176333630229,
+          "remaining_capacity_mah": 3776.088166815114,
+          "price_krw": 4200.0,
+          "price_degradation_percent": 30.000000000000004
+        }
+      ]
+    }
+  },
+  "economic_analysis": {
+    "저온_저속": {
+      "soh_80_cycle": 1500,
+      "soh_60_cycle": null,
+      "final_soh": 79.71214931570574,
+      "final_capacity": 3985.6074657852873,
+      "final_price": 4200.0,
+      "total_price_loss": 1800.0,
+      "price_loss_percent": 30.000000000000004
+    },
+    "저온_고속": {
+      "soh_80_cycle": 1450,
+      "soh_60_cycle": null,
+      "final_soh": 79.14041323765323,
+      "final_capacity": 3957.020661882662,
+      "final_price": 4200.0,
+      "total_price_loss": 1800.0,
+      "price_loss_percent": 30.000000000000004
+    },
+    "상온_저속": {
+      "soh_80_cycle": null,
+      "soh_60_cycle": null,
+      "final_soh": 85.9702409912438,
+      "final_capacity": 4298.5120495621895,
+      "final_price": 6000.0,
+      "total_price_loss": 0.0,
+      "price_loss_percent": 0.0
+    },
+    "상온_고속": {
+      "soh_80_cycle": null,
+      "soh_60_cycle": null,
+      "final_soh": 85.55865687131744,
+      "final_capacity": 4277.932843565872,
+      "final_price": 6000.0,
+      "total_price_loss": 0.0,
+      "price_loss_percent": 0.0
+    },
+    "고온_저속": {
+      "soh_80_cycle": null,
+      "soh_60_cycle": null,
+      "final_soh": 85.97007071231069,
+      "final_capacity": 4298.503535615534,
+      "final_price": 6000.0,
+      "total_price_loss": 0.0,
+      "price_loss_percent": 0.0
+    },
+    "고온_고속": {
+      "soh_80_cycle": null,
+      "soh_60_cycle": null,
+      "final_soh": 85.55848202780275,
+      "final_capacity": 4277.924101390137,
+      "final_price": 6000.0,
+      "total_price_loss": 0.0,
+      "price_loss_percent": 0.0
+    },
+    "극고온_저속": {
+      "soh_80_cycle": 1250,
+      "soh_60_cycle": null,
+      "final_soh": 76.17697954140499,
+      "final_capacity": 3808.8489770702495,
+      "final_price": 4200.0,
+      "total_price_loss": 1800.0,
+      "price_loss_percent": 30.000000000000004
+    },
+    "극고온_고속": {
+      "soh_80_cycle": 1200,
+      "soh_60_cycle": null,
+      "final_soh": 75.52176333630229,
+      "final_capacity": 3776.088166815114,
+      "final_price": 4200.0,
+      "total_price_loss": 1800.0,
+      "price_loss_percent": 30.000000000000004
+    }
+  },
+  "battery_specs": {
+    "nominal_capacity_mah": 5000,
+    "min_capacity_mah": 4800,
+    "nominal_voltage_v": 3.65,
+    "max_charge_voltage_v": 4.2,
+    "discharge_cutoff_v": 2.5,
+    "max_charge_current_a": 10,
+    "continuous_discharge_a": 25,
+    "peak_discharge_a": 45,
+    "energy_density_wh_kg": 260,
+    "energy_density_wh_l": 742,
+    "weight_g": 71,
+    "diameter_mm": 21.2,
+    "length_mm": 70.6,
+    "internal_resistance_mohm": 14,
+    "charge_temp_range": [
+      -10,
+      60
+    ],
+    "discharge_temp_range": [
+      -20,
+      80
+    ],
+    "cycle_life": 1500,
+    "price_krw": 6000
+  }
+}
